@@ -1,15 +1,56 @@
 /**********************************
- * Design by: [your GitHub username]
- * Design name: [your design name]
+ * Design by: [your 3mp4thy_C0r3]
+ * Design name: [The Classroom]
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
- * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * Acknowledgments/Sources: [images, fonts, borrowed code,]
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
-* { box-sizing: border-box; }
-body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
-.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
-h1, h2, h3, h4 { line-height: 1.2; }
-a { color: #174c82; }
-a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+
+@import url('https://fonts.googleapis.com/css2?family=Fascinate+Inline&family=Hammersmith+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Walter+Turncoat&display=swap');
+
+body {
+  background-image: url(Images/Classroom.png);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+Header {
+  color: rgb(120, 17, 17);
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+
+main {}
+
+p {
+  padding-left: 55px;
+  max-width: 600px;
+  color: white;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  margin: -5px;
+  font-size: 50px;
+}
+
+h3 {
+  color: white;
+  font-family: "Walter Turncoat", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+a {
+  color: #fff9b2;
+}
+
 /* Design the layout and all three sidebar menus yourself. */
