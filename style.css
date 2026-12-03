@@ -29,12 +29,13 @@ Header {
 main {}
 
 p {
-  padding-left: 55px;
-  max-width: 600px;
+  margin-left: 55px;
+  max-width: 50dvh;
   color: white;
   font-family: "Special Elite", system-ui;
   font-weight: 400;
   font-style: normal;
+  background-color: rgb(18, 77, 0);
 }
 
 h1 {
@@ -42,15 +43,40 @@ h1 {
   font-size: 50px;
 }
 
+h2 {
+  margin-top: -2px;
+}
+
 h3 {
   color: white;
   font-family: "Walter Turncoat", cursive;
   font-weight: 400;
   font-style: normal;
+  background-color: rgb(18, 77, 0);
+  margin-left: 55px;
+  max-width: 700px;
 }
 
 a {
   color: #fff9b2;
 }
 
+
+
+li {
+  background-color: rgb(18, 77, 0);
+}
+
+body::before {
+  background-image: url(Images/Teacher.png);
+  content: "";
+  display: block;
+  position: absolute;
+  right: 15dvw;
+  top: 20dvh;
+  width: 16dvw;
+  height: 50dvh;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
 /* Design the layout and all three sidebar menus yourself. */
