@@ -1,6 +1,6 @@
 # Design work and checks
 
-- [ ] Choose a theme and sketch the layout before coding.
+- [Done] Choose a theme and sketch the layout before coding.
 - [ ] Fill in the stylesheet header, including design name and sources.
 - [ ] Customize every section, typography, palette, and all three menus.
 - [ ] Test all three style links, Next, View All, and View CSS.
@@ -16,5 +16,6 @@
 Width / design / issue / change / result:
 
 ## Design explanation
-
+- Classroom with a chalkboard. teacher stands in front with a pointer, arm rotates to match scroll. (all text is within chalkboard, scroll through chalkboard.) 
+- For menu items, there will be students sitting across the bottom. when hovered over, they raise their hand. 
 ## Questions for Mr. Hinkle
