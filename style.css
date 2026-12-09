@@ -19,16 +19,11 @@ body {
   background-size: 1000px;
 }
 
-Header {
-  color: rgb(120, 17, 17);
-  font-family: "Fascinate Inline", system-ui;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.intro {
+.page-wrapper {
   height: 275px;
   overflow: scroll;
+  margin-top: 100px;
+  scroll-timeline: --scrolling;
 }
 
 p {
@@ -44,17 +39,36 @@ p {
 h1 {
   font-size: 50px;
   position: absolute;
-  up: -75px;
+  top: -35px;
   left: 250px;
-  margin-top: -5px;
+  color: rgb(120, 17, 17);
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 h2 {
-  margin-top: -10px;
   padding-left: 350px;
+  position: absolute;
+  top: 35px;
+  color: rgb(120, 17, 17);
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 h3 {
+  color: white;
+  font-family: "Walter Turncoat", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(18, 77, 0);
+  margin-left: 55px;
+  max-width: 484px;
+  margin-bottom: -5px;
+}
+
+h4 {
   color: white;
   font-family: "Walter Turncoat", cursive;
   font-weight: 400;
@@ -72,6 +86,11 @@ a {
 li {
   background-color: rgb(18, 77, 0);
   color: white;
+  margin-left: 40px;
+  max-width: 470px;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 body::before {
@@ -88,7 +107,7 @@ body::before {
   z-index: 2;
 }
 
-Header::before {
+header::before {
   background-image: url(Images/Teacher_Arm.png);
   content: "";
   background-size: contain;
@@ -96,10 +115,40 @@ Header::before {
   display: block;
   position: absolute;
   left: 600px;
-  top: 50px;
-  width: 155px;
+  top: 65px;
+  width: 150px;
   height: 200px;
-  transform-origin: 145px 150px;
-  rotate: 345deg;
+  transform-origin: 120px 140px;
+  animation-name: wave;
+  animation-timeline: --scrolling;
+  animation-timing-function: linear;
+}
+
+@keyframes wave {
+  0% {
+    rotate: 0deg;
+  }
+
+  100% {
+    rotate: -90deg;
+  }
+}
+
+.design-selection {
+  position:absolute;
+  top: 400px
+}
+
+.design-selection::after {
+  background-image: url(Images/green.png);
+  content: "";
+  background-size: contain;    
+  background-repeat: no-repeat;
+  display: block;
+  width: 420px;
+  height: 300px;
+  position: absolute;
+  top: -10px;
+  left: -80px;
 }
 /* Design the layout and all three sidebar menus yourself. */
