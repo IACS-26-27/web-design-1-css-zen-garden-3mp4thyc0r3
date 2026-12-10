@@ -1,5 +1,5 @@
 /**********************************
- * Design by: [your 3mp4thy_C0r3]
+ * Design by: [3mp4thy_C0r3]
  * Design name: [The Classroom]
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
@@ -98,13 +98,13 @@ body::before {
   content: "";
   display: block;
   position: absolute;
-  left: 700px;
+  left: 675px;
   top: 100px;
   width: 150px;
   height: 400px;
   background-size: contain;
   background-repeat: no-repeat;
-  z-index: 2;
+  z-index: -1;
 }
 
 header::before {
@@ -114,7 +114,7 @@ header::before {
   background-repeat: no-repeat;
   display: block;
   position: absolute;
-  left: 600px;
+  left: 580px;
   top: 65px;
   width: 150px;
   height: 200px;
@@ -122,6 +122,7 @@ header::before {
   animation-name: wave;
   animation-timeline: --scrolling;
   animation-timing-function: linear;
+  z-index: -2;
 }
 
 @keyframes wave {
@@ -139,6 +140,12 @@ header::before {
   top: 400px
 }
 
+.design-archives {
+  position: absolute;
+  top: 400px;
+  left: 200px;
+}
+
 .design-selection::after {
   background-image: url(Images/green.png);
   content: "";
@@ -149,6 +156,87 @@ header::before {
   height: 300px;
   position: absolute;
   top: -10px;
-  left: -80px;
+  left: -95px;
+}
+
+.design-selection::before {
+  background-image: url(Images/purple.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 317px;
+  position: absolute;
+  top: -36px;
+  left: 130px;
+}
+
+.design-archives::after {
+  background-image: url(Images/blue.png);
+  content: "";
+  background-size: cover;    
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 25px;
+  left: 330px;
+  overflow: hidden;
+}
+
+.design-archives::before {
+  background-image: url(Images/yellow.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 317px;
+  position: absolute;
+  top: -36px;
+  left: 180px;
+}
+
+.zen-resources::after {
+  background-image: url(Images/red.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 0px;
+  overflow:hidden;
+}
+
+.zen-resources::before {
+  background-image: url(Images/orange.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 255px;
+}
+
+.page-wrapper::after {
+  background-image: url(Images/bookshelf.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 500px;
+  height: 400px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: -3;
 }
 /* Design the layout and all three sidebar menus yourself. */
