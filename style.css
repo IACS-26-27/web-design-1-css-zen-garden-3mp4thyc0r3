@@ -136,30 +136,43 @@ header::before {
 }
 
 .design-selection {
-  position:absolute;
-  top: 400px
+  position: absolute;
+  top: 85px;
+  left: 745px;
+  max-width: 225px;
+  max-height: 380px;
+  overflow: scroll;
+  z-index: 5;
 }
 
 .design-archives {
   position: absolute;
-  top: 400px;
-  left: 200px;
+  top: -13px;
+  left: 750px;
+  z-index: 6;
 }
 
-.design-selection::after {
+.zen-resources {
+  position: absolute;
+  top: 400px;
+  left: 100px;
+  z-index: 6;
+}
+
+.preamble::after {
   background-image: url(Images/green.png);
   content: "";
-  background-size: contain;    
+  background-size: contain;
   background-repeat: no-repeat;
   display: block;
   width: 420px;
   height: 300px;
   position: absolute;
-  top: -10px;
+  top: 388px;
   left: -95px;
 }
 
-.design-selection::before {
+.preamble::before {
   background-image: url(Images/purple.png);
   content: "";
   background-size: contain;
@@ -168,25 +181,25 @@ header::before {
   width: 456px;
   height: 317px;
   position: absolute;
-  top: -36px;
+  top: 360px;
   left: 130px;
 }
 
-.design-archives::after {
+.explanation::after {
   background-image: url(Images/blue.png);
   content: "";
-  background-size: cover;    
+  background-size: cover;
   background-repeat: no-repeat;
   display: block;
   width: 456px;
   height: 270px;
   position: absolute;
-  top: 25px;
-  left: 330px;
+  top: 425px;
+  left: 525px;
   overflow: hidden;
 }
 
-.design-archives::before {
+.explanation::before {
   background-image: url(Images/yellow.png);
   content: "";
   background-size: contain;
@@ -195,11 +208,11 @@ header::before {
   width: 456px;
   height: 317px;
   position: absolute;
-  top: -36px;
-  left: 180px;
+  top: 360px;
+  left: 355px;
 }
 
-.zen-resources::after {
+.participation::after {
   background-image: url(Images/red.png);
   content: "";
   background-size: cover;
@@ -210,10 +223,10 @@ header::before {
   position: absolute;
   top: 425px;
   left: 0px;
-  overflow:hidden;
+  overflow: hidden;
 }
 
-.zen-resources::before {
+.participation::before {
   background-image: url(Images/orange.png);
   content: "";
   background-size: cover;
@@ -226,17 +239,18 @@ header::before {
   left: 255px;
 }
 
-.page-wrapper::after {
+.requirements::after {
   background-image: url(Images/bookshelf.png);
   content: "";
   background-size: contain;
   background-repeat: no-repeat;
   display: block;
-  width: 500px;
+  width: 278px;
   height: 400px;
   position: absolute;
-  top: 0px;
-  left: 0px;
+  top: 80px;
+  left: 715px;
   z-index: -3;
 }
+
 /* Design the layout and all three sidebar menus yourself. */
