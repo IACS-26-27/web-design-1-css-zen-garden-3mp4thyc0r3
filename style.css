@@ -1,15 +1,256 @@
 /**********************************
- * Design by: [your GitHub username]
- * Design name: [your design name]
+ * Design by: [3mp4thy_C0r3]
+ * Design name: [The Classroom]
  * Portfolio: [your published portfolio URL, when ready]
  * License: [choose a license]
- * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
+ * Acknowledgments/Sources: [images, fonts, borrowed code,]
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
-* { box-sizing: border-box; }
-body { margin: 0; background: #edf0f2; color: #20242a; font-family: system-ui, sans-serif; line-height: 1.6; }
-.page-wrapper { max-width: 60rem; margin: auto; padding: 1rem; background: #fff; }
-h1, h2, h3, h4 { line-height: 1.2; }
-a { color: #174c82; }
-a:focus-visible { outline: 3px solid #b54708; outline-offset: 3px; }
+
+@import url('https://fonts.googleapis.com/css2?family=Fascinate+Inline&family=Hammersmith+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Walter+Turncoat&display=swap');
+
+body {
+  background-image: url(Images/Classroom.png);
+  background-position: top left;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-size: 1000px;
+}
+
+.page-wrapper {
+  height: 275px;
+  overflow: scroll;
+  margin-top: 100px;
+  scroll-timeline: --scrolling;
+}
+
+p {
+  margin-left: 40px;
+  max-width: 500px;
+  color: white;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(18, 77, 0);
+}
+
+h1 {
+  font-size: 50px;
+  position: absolute;
+  top: -35px;
+  left: 250px;
+  color: rgb(120, 17, 17);
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+  padding-left: 350px;
+  position: absolute;
+  top: 35px;
+  color: rgb(120, 17, 17);
+  font-family: "Fascinate Inline", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h3 {
+  color: white;
+  font-family: "Walter Turncoat", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(18, 77, 0);
+  margin-left: 55px;
+  max-width: 484px;
+  margin-bottom: -5px;
+}
+
+h4 {
+  color: white;
+  font-family: "Walter Turncoat", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(18, 77, 0);
+  margin-left: 55px;
+  max-width: 484px;
+  margin-bottom: -5px;
+}
+
+a {
+  color: #fff9b2;
+}
+
+li {
+  background-color: rgb(18, 77, 0);
+  color: white;
+  margin-left: 40px;
+  max-width: 470px;
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body::before {
+  background-image: url(Images/Teacher.png);
+  content: "";
+  display: block;
+  position: absolute;
+  left: 675px;
+  top: 100px;
+  width: 150px;
+  height: 400px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+header::before {
+  background-image: url(Images/Teacher_Arm.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  position: absolute;
+  left: 580px;
+  top: 65px;
+  width: 150px;
+  height: 200px;
+  transform-origin: 120px 140px;
+  animation-name: wave;
+  animation-timeline: --scrolling;
+  animation-timing-function: linear;
+  z-index: -2;
+}
+
+@keyframes wave {
+  0% {
+    rotate: 0deg;
+  }
+
+  100% {
+    rotate: -90deg;
+  }
+}
+
+.design-selection {
+  position: absolute;
+  top: 85px;
+  left: 745px;
+  max-width: 225px;
+  max-height: 380px;
+  overflow: scroll;
+  z-index: 5;
+}
+
+.design-archives {
+  position: absolute;
+  top: -13px;
+  left: 750px;
+  z-index: 6;
+}
+
+.zen-resources {
+  position: absolute;
+  top: 400px;
+  left: 100px;
+  z-index: 6;
+}
+
+.preamble::after {
+  background-image: url(Images/green.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 420px;
+  height: 300px;
+  position: absolute;
+  top: 388px;
+  left: -95px;
+}
+
+.preamble::before {
+  background-image: url(Images/purple.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 317px;
+  position: absolute;
+  top: 360px;
+  left: 130px;
+}
+
+.explanation::after {
+  background-image: url(Images/blue.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 525px;
+  overflow: hidden;
+}
+
+.explanation::before {
+  background-image: url(Images/yellow.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 317px;
+  position: absolute;
+  top: 360px;
+  left: 355px;
+}
+
+.participation::after {
+  background-image: url(Images/red.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 0px;
+  overflow: hidden;
+}
+
+.participation::before {
+  background-image: url(Images/orange.png);
+  content: "";
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 270px;
+  position: absolute;
+  top: 425px;
+  left: 255px;
+}
+
+.requirements::after {
+  background-image: url(Images/bookshelf.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 278px;
+  height: 400px;
+  position: absolute;
+  top: 80px;
+  left: 715px;
+  z-index: -3;
+}
+
 /* Design the layout and all three sidebar menus yourself. */
