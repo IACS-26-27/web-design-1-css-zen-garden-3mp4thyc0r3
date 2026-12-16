@@ -26,6 +26,76 @@ body {
   scroll-timeline: --scrolling;
 }
 
+.intro {
+  a {
+    color: #fff9b2;
+  }
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
+.explanation {
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
+.participation {
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
+.requirements {
+  li {
+    background-color: rgb(18, 77, 0);
+    color: white;
+    margin-left: 40px;
+    max-width: 470px;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  a {
+    color: #fff9b2;
+  }
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(18, 77, 0);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+}
+
 p {
   margin-left: 40px;
   max-width: 500px;
@@ -57,17 +127,6 @@ h2 {
   font-style: normal;
 }
 
-h3 {
-  color: white;
-  font-family: "Walter Turncoat", cursive;
-  font-weight: 400;
-  font-style: normal;
-  background-color: rgb(18, 77, 0);
-  margin-left: 55px;
-  max-width: 484px;
-  margin-bottom: -5px;
-}
-
 h4 {
   color: white;
   font-family: "Walter Turncoat", cursive;
@@ -79,19 +138,101 @@ h4 {
   margin-bottom: -5px;
 }
 
-a {
-  color: #fff9b2;
+.design-selection {
+  position: absolute;
+  top: 86px;
+  left: 750px;
+  max-width: 225px;
+  max-height: 390px;
+  overflow: scroll;
+  z-index: 5;
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgba(200, 106, 51, 0.45);
+    margin-left: 55px;
+    max-width: 484px;
+    margin-bottom: -5px;
+  }
+
+  li {
+    background-color: rgba(200, 106, 51, 0.45);
+    color: white;
+    margin-left: 40px;
+    max-width: 470px;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  a {
+    color: #fef597;
+  }
 }
 
-li {
-  background-color: rgb(18, 77, 0);
-  color: white;
-  margin-left: 40px;
-  max-width: 470px;
-  font-family: "Special Elite", system-ui;
-  font-weight: 400;
-  font-style: normal;
+.design-archives {
+  position: absolute;
+  top: -10px;
+  left: 750px;
+  z-index: 6;
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-bottom: -10px;
+    margin-left: 65px;
+  }
+
+  li {
+    color: white;
+    margin-left: 40px;
+    max-width: 470px;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  a {
+    color: #fff589;
+  }
 }
+
+.zen-resources {
+  position: absolute;
+  top: 400px;
+  left: 100px;
+  z-index: 6;
+  max-width: 130px;
+
+  h3 {
+    color: white;
+    font-family: "Walter Turncoat", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  ul {
+    display: grid;
+  }
+
+  li {
+    color: white;
+    font-family: "Special Elite", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  a {
+    color: #fef597;
+  }
+}
+
+/*Images below*/
 
 body::before {
   background-image: url(Images/Teacher.png);
@@ -135,28 +276,17 @@ header::before {
   }
 }
 
-.design-selection {
+.preamble::before {
+  background-image: url(Images/purple.png);
+  content: "";
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  width: 456px;
+  height: 317px;
   position: absolute;
-  top: 85px;
-  left: 745px;
-  max-width: 225px;
-  max-height: 380px;
-  overflow: scroll;
-  z-index: 5;
-}
-
-.design-archives {
-  position: absolute;
-  top: -13px;
-  left: 750px;
-  z-index: 6;
-}
-
-.zen-resources {
-  position: absolute;
-  top: 400px;
-  left: 100px;
-  z-index: 6;
+  top: 360px;
+  left: 130px;
 }
 
 .preamble::after {
@@ -172,8 +302,8 @@ header::before {
   left: -95px;
 }
 
-.preamble::before {
-  background-image: url(Images/purple.png);
+.explanation::before {
+  background-image: url(Images/yellow.png);
   content: "";
   background-size: contain;
   background-repeat: no-repeat;
@@ -182,7 +312,7 @@ header::before {
   height: 317px;
   position: absolute;
   top: 360px;
-  left: 130px;
+  left: 355px;
 }
 
 .explanation::after {
@@ -199,17 +329,17 @@ header::before {
   overflow: hidden;
 }
 
-.explanation::before {
-  background-image: url(Images/yellow.png);
+.participation::before {
+  background-image: url(Images/orange.png);
   content: "";
-  background-size: contain;
+  background-size: cover;
   background-repeat: no-repeat;
   display: block;
   width: 456px;
-  height: 317px;
+  height: 270px;
   position: absolute;
-  top: 360px;
-  left: 355px;
+  top: 425px;
+  left: 255px;
 }
 
 .participation::after {
@@ -224,19 +354,6 @@ header::before {
   top: 425px;
   left: 0px;
   overflow: hidden;
-}
-
-.participation::before {
-  background-image: url(Images/orange.png);
-  content: "";
-  background-size: cover;
-  background-repeat: no-repeat;
-  display: block;
-  width: 456px;
-  height: 270px;
-  position: absolute;
-  top: 425px;
-  left: 255px;
 }
 
 .requirements::after {
