@@ -15,14 +15,13 @@ body {
   background-image: url(Images/Classroom.png);
   background-position: top left;
   background-repeat: no-repeat;
-  background-size: contain;
-  background-size: 1000px;
+  background-size: cover;
 }
 
 .page-wrapper {
-  height: 275px;
+  height: 36dvh;
   overflow: scroll;
-  margin-top: 100px;
+  margin-top: 13dvh;
   scroll-timeline: --scrolling;
 }
 
@@ -311,7 +310,7 @@ header::before {
   width: 456px;
   height: 317px;
   position: absolute;
-  top: 360px;
+  bottom: 5dvh;
   left: 130px;
 }
 
@@ -377,7 +376,7 @@ header::before {
   width: 456px;
   height: 270px;
   position: absolute;
-  top: 425px;
+  bottom: 2dvh;
   left: 0px;
   overflow: hidden;
 }
@@ -388,11 +387,11 @@ header::before {
   background-size: contain;
   background-repeat: no-repeat;
   display: block;
-  width: 278px;
-  height: 400px;
+  width: 40dvh;
+  height: 60dvh;
   position: absolute;
-  top: 80px;
-  left: 715px;
+  top: 8dvh;
+  right: 0dvh;
   z-index: -3;
 }
 
